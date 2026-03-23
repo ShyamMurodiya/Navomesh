@@ -1,0 +1,21 @@
+part_id,part_name,part_category,compatible_machines,unit,current_stock,minimum_threshold,reorder_quantity,unit_cost_inr,supplier,lead_time_days,last_ordered,last_used
+P001,Cutting Insert carbide,Tooling,CNC Milling;CNC Lathe;Surface Grinder,pieces,8,10,50,450,Sandvik India,7,2024-02-20,2024-03-04
+P002,Hydraulic Seal Kit,Seals & Gaskets,Hydraulic Press;Centrifugal Pump,set,3,5,20,1200,Parker Hamelwit,10,2024-02-10,2024-03-02
+P003,Conveyor Belt V-Type,Belts & Pulleys,Conveyor Belt,piece,2,3,10,3500,Gates India,14,2024-01-25,2024-02-28
+P004,Industrial Bearing 6205,Bearings,CNC Milling;CNC Lathe;Surface Grinder;Drill Press,piece,25,8,100,280,SKF India,5,2024-03-01,2024-03-05
+P005,Servo Motor 1kW,Motors & Drives,Industrial Robot;CNC Milling;CNC Lathe,piece,4,3,10,18500,Siemens India,21,2024-01-15,2024-02-20
+P006,Air Filter Cartridge,Filtration,Air Compressor;CNC Milling,piece,12,5,30,650,Donaldson India,7,2024-02-25,2024-03-03
+P007,Welding Tip Electrode,Tooling,Welding Robot,piece,45,20,200,85,Lincoln Electric,3,2024-03-02,2024-03-05
+P008,Pump Impeller 150mm,Pump Components,Centrifugal Pump,piece,2,2,5,4200,Kirloskar,14,2024-01-20,2024-02-15
+P009,Laser Lens Protective,Optics,Laser Cutter,piece,6,4,20,2800,Precitec India,10,2024-02-18,2024-03-01
+P010,Injection Nozzle Assembly,Tooling,Injection Molding,piece,1,3,10,8500,Husky India,21,2023-12-20,2024-02-28
+P011,Hydraulic Oil ISO46,Lubricants,Hydraulic Press;CNC Milling;CNC Lathe,litre,85,20,200,180,Castrol India,3,2024-03-01,2024-03-04
+P012,Cooling Fan 24V,Electrical,Air Compressor;Welding Robot;Industrial Robot,piece,8,5,20,420,Ebm-papst India,7,2024-02-15,2024-03-02
+P013,Proximity Sensor NPN,Sensors,Conveyor Belt;Industrial Robot,piece,15,5,30,350,Autonics India,5,2024-02-28,2024-03-05
+P014,Control Board PLC,Electronics,CNC Milling;CNC Lathe,piece,1,2,5,25000,Siemens India,30,2024-01-10,2024-01-25
+P015,Gear Set Helical,Mechanical,Surface Grinder;Drill Press;CNC Lathe,set,3,2,10,6800,Rexnord India,14,2024-02-05,2024-03-01
+P016,Safety Relay Module,Safety,Welding Robot;Industrial Robot,piece,4,3,10,2200,Pilz India,10,2024-02-20,2024-03-03
+P017,Mold Core Insert,Tooling,Injection Molding,piece,2,3,8,15000,DME India,21,2023-11-30,2024-02-20
+P018,Drill Bit Set HSS,Tooling,Drill Press;CNC Milling,set,18,10,50,580,Dormer India,5,2024-02-28,2024-03-05
+P019,V-Belt B-Section,Belts & Pulleys,Surface Grinder;Air Compressor;Centrifugal Pump,piece,9,4,20,180,Gates India,5,2024-02-22,2024-03-04
+P020,Power Supply 24VDC,Electrical,Laser Cutter;Industrial Robot;CNC Milling,piece,3,3,8,3800,Meanwell India,14,2024-01-30,2024-02-18
